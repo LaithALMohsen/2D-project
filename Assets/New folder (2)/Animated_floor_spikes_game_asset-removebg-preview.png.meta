@@ -1,0 +1,917 @@
+fileFormatVersion: 2
+guid: 15169ca65b6a09a46a729e5dbca1d842
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5934628318827498271
+    second: Animated_floor_spikes_game_asset-removebg-preview_0
+  - first:
+      213: 1424330018844288429
+    second: Animated_floor_spikes_game_asset-removebg-preview_1
+  - first:
+      213: 7986797134144139373
+    second: Animated_floor_spikes_game_asset-removebg-preview_2
+  - first:
+      213: -6654779231411191285
+    second: Animated_floor_spikes_game_asset-removebg-preview_3
+  - first:
+      213: 8452755517212529636
+    second: Animated_floor_spikes_game_asset-removebg-preview_4
+  - first:
+      213: 7861952846446950158
+    second: Animated_floor_spikes_game_asset-removebg-preview_5
+  - first:
+      213: 6270861604031266974
+    second: Animated_floor_spikes_game_asset-removebg-preview_6
+  - first:
+      213: 742959089795370821
+    second: Animated_floor_spikes_game_asset-removebg-preview_7
+  - first:
+      213: 404994920687592454
+    second: Animated_floor_spikes_game_asset-removebg-preview_8
+  - first:
+      213: -8061828421401991023
+    second: Animated_floor_spikes_game_asset-removebg-preview_9
+  - first:
+      213: 6454409070805626109
+    second: Animated_floor_spikes_game_asset-removebg-preview_10
+  - first:
+      213: -4116557004810873418
+    second: Animated_floor_spikes_game_asset-removebg-preview_11
+  - first:
+      213: 1121087685573065706
+    second: Animated_floor_spikes_game_asset-removebg-preview_12
+  - first:
+      213: -4122630432343458881
+    second: Animated_floor_spikes_game_asset-removebg-preview_13
+  - first:
+      213: -6259410197324920878
+    second: Animated_floor_spikes_game_asset-removebg-preview_14
+  - first:
+      213: -341936627412161369
+    second: Animated_floor_spikes_game_asset-removebg-preview_15
+  - first:
+      213: -8203287142225981803
+    second: Animated_floor_spikes_game_asset-removebg-preview_16
+  - first:
+      213: 9040775962113306223
+    second: Animated_floor_spikes_game_asset-removebg-preview_17
+  - first:
+      213: -4835000576708600207
+    second: Animated_floor_spikes_game_asset-removebg-preview_18
+  - first:
+      213: 3680841803662116457
+    second: Animated_floor_spikes_game_asset-removebg-preview_19
+  - first:
+      213: 5103116005335745955
+    second: Animated_floor_spikes_game_asset-removebg-preview_20
+  - first:
+      213: -1361813506464933056
+    second: Animated_floor_spikes_game_asset-removebg-preview_21
+  - first:
+      213: -1775897501438273585
+    second: Animated_floor_spikes_game_asset-removebg-preview_22
+  - first:
+      213: 6087705353785002572
+    second: Animated_floor_spikes_game_asset-removebg-preview_23
+  - first:
+      213: -6051599786002329641
+    second: Animated_floor_spikes_game_asset-removebg-preview_24
+  - first:
+      213: 1713408498383752044
+    second: Animated_floor_spikes_game_asset-removebg-preview_25
+  - first:
+      213: -1092072315281546397
+    second: Animated_floor_spikes_game_asset-removebg-preview_26
+  - first:
+      213: -8980385292290972331
+    second: Animated_floor_spikes_game_asset-removebg-preview_27
+  - first:
+      213: -5686980708618884198
+    second: Animated_floor_spikes_game_asset-removebg-preview_28
+  - first:
+      213: -5477134919640557101
+    second: Animated_floor_spikes_game_asset-removebg-preview_29
+  - first:
+      213: -5877363827434237228
+    second: Animated_floor_spikes_game_asset-removebg-preview_30
+  - first:
+      213: 8932540765612161436
+    second: Animated_floor_spikes_game_asset-removebg-preview_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Animated_floor_spikes_game_asset-removebg-preview_0
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 496
+        width: 179
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e4305eacf6f3ada0800000000000000
+      internalID: -5934628318827498271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Animated_floor_spikes_game_asset-removebg-preview_1
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 495
+        width: 113
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da5a3201b9c34c310800000000000000
+      internalID: 1424330018844288429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Animated_floor_spikes_game_asset-removebg-preview_2
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 495
+        width: 122
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d60f4c97dadc6de60800000000000000
+      internalID: 7986797134144139373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Animated_floor_spikes_game_asset-removebg-preview_3
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 361
+        width: 42
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b02c61d2c8975a3a0800000000000000
+      internalID: -6654779231411191285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Animated_floor_spikes_game_asset-removebg-preview_4
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 374
+        width: 43
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e31da8bb583e4570800000000000000
+      internalID: 8452755517212529636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Animated_floor_spikes_game_asset-removebg-preview_5
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 360
+        width: 42
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e07775d95744b1d60800000000000000
+      internalID: 7861952846446950158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Animated_floor_spikes_game_asset-removebg-preview_6
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 375
+        width: 42
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e908be78763960750800000000000000
+      internalID: 6270861604031266974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Animated_floor_spikes_game_asset-removebg-preview_7
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 359
+        width: 41
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54f86e51b558f4a00800000000000000
+      internalID: 742959089795370821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Animated_floor_spikes_game_asset-removebg-preview_8
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 372
+        width: 47
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 604eb6f0cb4de9500800000000000000
+      internalID: 404994920687592454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Animated_floor_spikes_game_asset-removebg-preview_9
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 355
+        width: 48
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 198af2e93c1ae1090800000000000000
+      internalID: -8061828421401991023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Animated_floor_spikes_game_asset-removebg-preview_10
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 371
+        width: 48
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfcad6c5adaa29950800000000000000
+      internalID: 6454409070805626109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Animated_floor_spikes_game_asset-removebg-preview_11
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 355
+        width: 48
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b51a9ee63d0fd6c0800000000000000
+      internalID: -4116557004810873418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Animated_floor_spikes_game_asset-removebg-preview_12
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 372
+        width: 48
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aebb5ac6f47ee8f00800000000000000
+      internalID: 1121087685573065706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Animated_floor_spikes_game_asset-removebg-preview_13
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 308
+        width: 58
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbbf3f3e67979c6c0800000000000000
+      internalID: -4122630432343458881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Animated_floor_spikes_game_asset-removebg-preview_14
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 310
+        width: 56
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d78dfcd69b1229a0800000000000000
+      internalID: -6259410197324920878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Animated_floor_spikes_game_asset-removebg-preview_15
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 174
+        width: 39
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ac2763f272314bf0800000000000000
+      internalID: -341936627412161369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Animated_floor_spikes_game_asset-removebg-preview_16
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 174
+        width: 39
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59e47199ec1182e80800000000000000
+      internalID: -8203287142225981803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Animated_floor_spikes_game_asset-removebg-preview_17
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 174
+        width: 39
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6e67a366d9477d70800000000000000
+      internalID: 9040775962113306223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Animated_floor_spikes_game_asset-removebg-preview_18
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 174
+        width: 38
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17e9978a790a6ecb0800000000000000
+      internalID: -4835000576708600207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Animated_floor_spikes_game_asset-removebg-preview_19
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 177
+        width: 39
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96640b55e1af41330800000000000000
+      internalID: 3680841803662116457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Animated_floor_spikes_game_asset-removebg-preview_20
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 177
+        width: 40
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a5c5a928f8e1d640800000000000000
+      internalID: 5103116005335745955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Animated_floor_spikes_game_asset-removebg-preview_21
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 177
+        width: 39
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04b14d0c4ddd91de0800000000000000
+      internalID: -1361813506464933056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Animated_floor_spikes_game_asset-removebg-preview_22
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 177
+        width: 40
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc7944da1aeba57e0800000000000000
+      internalID: -1775897501438273585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Animated_floor_spikes_game_asset-removebg-preview_23
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 177
+        width: 39
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4a4995e3cfdb7450800000000000000
+      internalID: 6087705353785002572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Animated_floor_spikes_game_asset-removebg-preview_24
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 93
+        width: 48
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7df4080be06640ca0800000000000000
+      internalID: -6051599786002329641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Animated_floor_spikes_game_asset-removebg-preview_25
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 93
+        width: 48
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6b8c4583ff37c710800000000000000
+      internalID: 1713408498383752044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Animated_floor_spikes_game_asset-removebg-preview_26
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 93
+        width: 48
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 363ea9ae30e28d0f0800000000000000
+      internalID: -1092072315281546397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Animated_floor_spikes_game_asset-removebg-preview_27
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 93
+        width: 49
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 555aad228234f5380800000000000000
+      internalID: -8980385292290972331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Animated_floor_spikes_game_asset-removebg-preview_28
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 96
+        width: 48
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9ba54a2d29c311b0800000000000000
+      internalID: -5686980708618884198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Animated_floor_spikes_game_asset-removebg-preview_29
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 96
+        width: 48
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d9dfe74fce4df3b0800000000000000
+      internalID: -5477134919640557101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Animated_floor_spikes_game_asset-removebg-preview_30
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 96
+        width: 49
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d25d021db86f6ea0800000000000000
+      internalID: -5877363827434237228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Animated_floor_spikes_game_asset-removebg-preview_31
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 27
+        width: 418
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c99320cef72c6fb70800000000000000
+      internalID: 8932540765612161436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable: {}
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
